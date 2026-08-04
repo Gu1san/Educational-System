@@ -32,7 +32,7 @@ O relacionamento entre Student e Course é Many-to-Many, resolvido através da e
 ## Como executar o projeto
 - Clonar o repositório
 ```
-git clone <url-do-repositorio>
+git clone https://github.com/Gu1san/Educational-System
 ```
 - Aplicar migrations
 ```
